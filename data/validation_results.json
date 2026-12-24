@@ -1,0 +1,2426 @@
+{
+  "generated_utc": "2026-12-24T01:28:18.421459+00:00",
+  "datasets": {
+    "owid_measles_cases": {
+      "name": "WHO / OWID Reported Cases of Measles (1974-2024)",
+      "url": "https://ourworldindata.org/grapher/reported-cases-of-measles.csv?v=1&csvType=full&useColumnShortNames=true",
+      "citation": "World Health Organization (WHO) Immunization Data Portal via Our World in Data (1974-2024).",
+      "bytes": 217501,
+      "rows": 9538,
+      "sha256": "fa4d68f6239938441749728316d12069eec00cc012a6ce068f7d44982f6e709d"
+    },
+    "owid_vacc_cov": {
+      "name": "WHO / UNICEF WUENIC Global Vaccination Coverage Including MCV1 (1980-2025)",
+      "url": "https://ourworldindata.org/grapher/global-vaccination-coverage.csv?v=1&csvType=full&useColumnShortNames=true",
+      "citation": "WHO / UNICEF Estimates of National Immunization Coverage (WUENIC) via Our World in Data (1980-2025).",
+      "bytes": 387884,
+      "rows": 9473,
+      "sha256": "653e6d4ba091a6195de31c99169aeb8a4ecfc0645b145f083c801729e0fec9b6"
+    },
+    "who_gho_mcv2": {
+      "name": "WHO Global Health Observatory Official MCV2 Coverage (2000-2024)",
+      "url": "https://ghoapi.azureedge.net/api/MCV2",
+      "citation": "World Health Organization (WHO) Global Health Observatory OData API (Indicator MCV2).",
+      "bytes": 2924625,
+      "rows": 5337,
+      "sha256": "4779b4112a3655eb60ed1e40058496e253b9a6d33a4cdff7b84a4270b668fb9d"
+    },
+    "owid_population": {
+      "name": "Our World in Data / UN Historical & Current Population",
+      "url": "https://ourworldindata.org/grapher/population.csv?v=1&csvType=full&useColumnShortNames=true",
+      "citation": "UN World Population Prospects / HYDE via Our World in Data.",
+      "bytes": 1594193,
+      "rows": 58824,
+      "sha256": "31c97de9a52df0792e34c4bb5ee80bf266cfa12bc0587c829715e0829a97a536"
+    }
+  },
+  "test1_global_measles_1980_2024": {
+    "year_start": 1980,
+    "year_end": 2024,
+    "cases_1980": 3852242,
+    "cases_2016_trough": 132490,
+    "cases_2024": 675533,
+    "mcv1_1980": 16.0,
+    "mcv1_2019": 86.0,
+    "mcv1_2021_trough": 81.0,
+    "mcv1_2024": 84.0,
+    "series_1980_2024": [
+      {
+        "year": 1980,
+        "world_mcv1_pct": 16.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 3852242
+      },
+      {
+        "year": 1981,
+        "world_mcv1_pct": 19.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 4078455
+      },
+      {
+        "year": 1982,
+        "world_mcv1_pct": 20.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 3623758
+      },
+      {
+        "year": 1983,
+        "world_mcv1_pct": 36.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 3586101
+      },
+      {
+        "year": 1984,
+        "world_mcv1_pct": 40.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 3026973
+      },
+      {
+        "year": 1985,
+        "world_mcv1_pct": 46.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 2819553
+      },
+      {
+        "year": 1986,
+        "world_mcv1_pct": 46.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 2078696
+      },
+      {
+        "year": 1987,
+        "world_mcv1_pct": 53.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 1682847
+      },
+      {
+        "year": 1988,
+        "world_mcv1_pct": 62.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 1663940
+      },
+      {
+        "year": 1989,
+        "world_mcv1_pct": 67.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 1822390
+      },
+      {
+        "year": 1990,
+        "world_mcv1_pct": 73.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 1325074
+      },
+      {
+        "year": 1991,
+        "world_mcv1_pct": 68.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 1370243
+      },
+      {
+        "year": 1992,
+        "world_mcv1_pct": 68.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 1481192
+      },
+      {
+        "year": 1993,
+        "world_mcv1_pct": 69.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 1143945
+      },
+      {
+        "year": 1994,
+        "world_mcv1_pct": 71.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 926808
+      },
+      {
+        "year": 1995,
+        "world_mcv1_pct": 73.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 720391
+      },
+      {
+        "year": 1996,
+        "world_mcv1_pct": 73.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 870218
+      },
+      {
+        "year": 1997,
+        "world_mcv1_pct": 71.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 825673
+      },
+      {
+        "year": 1998,
+        "world_mcv1_pct": 70.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 694466
+      },
+      {
+        "year": 1999,
+        "world_mcv1_pct": 71.0,
+        "median_country_mcv2_pct": null,
+        "world_measles_cases": 752407
+      },
+      {
+        "year": 2000,
+        "world_mcv1_pct": 71.0,
+        "median_country_mcv2_pct": 0.0,
+        "world_measles_cases": 853479
+      },
+      {
+        "year": 2001,
+        "world_mcv1_pct": 72.0,
+        "median_country_mcv2_pct": 0.0,
+        "world_measles_cases": 849173
+      },
+      {
+        "year": 2002,
+        "world_mcv1_pct": 72.0,
+        "median_country_mcv2_pct": 0.0,
+        "world_measles_cases": 586471
+      },
+      {
+        "year": 2003,
+        "world_mcv1_pct": 73.0,
+        "median_country_mcv2_pct": 0.0,
+        "world_measles_cases": 679856
+      },
+      {
+        "year": 2004,
+        "world_mcv1_pct": 75.0,
+        "median_country_mcv2_pct": 22.0,
+        "world_measles_cases": 513406
+      },
+      {
+        "year": 2005,
+        "world_mcv1_pct": 77.0,
+        "median_country_mcv2_pct": 56.0,
+        "world_measles_cases": 585701
+      },
+      {
+        "year": 2006,
+        "world_mcv1_pct": 79.0,
+        "median_country_mcv2_pct": 62.0,
+        "world_measles_cases": 377576
+      },
+      {
+        "year": 2007,
+        "world_mcv1_pct": 79.0,
+        "median_country_mcv2_pct": 76.0,
+        "world_measles_cases": 285031
+      },
+      {
+        "year": 2008,
+        "world_mcv1_pct": 81.0,
+        "median_country_mcv2_pct": 79.0,
+        "world_measles_cases": 278751
+      },
+      {
+        "year": 2009,
+        "world_mcv1_pct": 83.0,
+        "median_country_mcv2_pct": 78.5,
+        "world_measles_cases": 278637
+      },
+      {
+        "year": 2010,
+        "world_mcv1_pct": 84.0,
+        "median_country_mcv2_pct": 78.5,
+        "world_measles_cases": 343806
+      },
+      {
+        "year": 2011,
+        "world_mcv1_pct": 84.0,
+        "median_country_mcv2_pct": 81.0,
+        "world_measles_cases": 359332
+      },
+      {
+        "year": 2012,
+        "world_mcv1_pct": 84.0,
+        "median_country_mcv2_pct": 81.0,
+        "world_measles_cases": 212376
+      },
+      {
+        "year": 2013,
+        "world_mcv1_pct": 84.0,
+        "median_country_mcv2_pct": 84.0,
+        "world_measles_cases": 275307
+      },
+      {
+        "year": 2014,
+        "world_mcv1_pct": 84.0,
+        "median_country_mcv2_pct": 86.0,
+        "world_measles_cases": 282078
+      },
+      {
+        "year": 2015,
+        "world_mcv1_pct": 84.0,
+        "median_country_mcv2_pct": 86.0,
+        "world_measles_cases": 214808
+      },
+      {
+        "year": 2016,
+        "world_mcv1_pct": 85.0,
+        "median_country_mcv2_pct": 86.0,
+        "world_measles_cases": 132490
+      },
+      {
+        "year": 2017,
+        "world_mcv1_pct": 85.0,
+        "median_country_mcv2_pct": 86.0,
+        "world_measles_cases": 173457
+      },
+      {
+        "year": 2018,
+        "world_mcv1_pct": 86.0,
+        "median_country_mcv2_pct": 85.0,
+        "world_measles_cases": 359295
+      },
+      {
+        "year": 2019,
+        "world_mcv1_pct": 86.0,
+        "median_country_mcv2_pct": 87.0,
+        "world_measles_cases": 873373
+      },
+      {
+        "year": 2020,
+        "world_mcv1_pct": 83.0,
+        "median_country_mcv2_pct": 83.0,
+        "world_measles_cases": 159240
+      },
+      {
+        "year": 2021,
+        "world_mcv1_pct": 81.0,
+        "median_country_mcv2_pct": 82.0,
+        "world_measles_cases": 123152
+      },
+      {
+        "year": 2022,
+        "world_mcv1_pct": 83.0,
+        "median_country_mcv2_pct": 83.0,
+        "world_measles_cases": 206775
+      },
+      {
+        "year": 2023,
+        "world_mcv1_pct": 83.0,
+        "median_country_mcv2_pct": 83.0,
+        "world_measles_cases": 669083
+      },
+      {
+        "year": 2024,
+        "world_mcv1_pct": 84.0,
+        "median_country_mcv2_pct": 82.0,
+        "world_measles_cases": 675533
+      }
+    ]
+  },
+  "test2_2024_two_dose_elimination_cliff": {
+    "n_countries": 178,
+    "spearman_peff_vs_inc": -0.2754,
+    "strata": {
+      "mcv1_lt_80": {
+        "n": 45,
+        "median_inc_per_1m": 35.18,
+        "pct_near_elim_lt_5_per_1m": 28.9,
+        "pct_outbreak_ge_20_per_1m": 57.8
+      },
+      "mcv1_80_to_95": {
+        "n": 77,
+        "median_inc_per_1m": 0.9,
+        "pct_near_elim_lt_5_per_1m": 63.6,
+        "pct_outbreak_ge_20_per_1m": 23.4
+      },
+      "mcv1_ge_95_mcv2_lt_90": {
+        "n": 11,
+        "median_inc_per_1m": 0.74,
+        "pct_near_elim_lt_5_per_1m": 54.5,
+        "pct_outbreak_ge_20_per_1m": 18.2
+      },
+      "mcv1_ge_95_mcv2_ge_90": {
+        "n": 45,
+        "median_inc_per_1m": 1.64,
+        "pct_near_elim_lt_5_per_1m": 64.4,
+        "pct_outbreak_ge_20_per_1m": 26.7
+      }
+    },
+    "dual_high_outbreak_exceptions_ge20": [
+      {
+        "country": "Kyrgyzstan",
+        "iso3": "KGZ",
+        "year": 2023,
+        "mcv1_pct": 96.0,
+        "mcv2_pct": 93.0,
+        "p_eff_pct": 94.15,
+        "cases": 7046,
+        "inc_per_1m": 996.11
+      },
+      {
+        "country": "Armenia",
+        "iso3": "ARM",
+        "year": 2023,
+        "mcv1_pct": 96.0,
+        "mcv2_pct": 96.0,
+        "p_eff_pct": 94.56,
+        "cases": 554,
+        "inc_per_1m": 188.22
+      },
+      {
+        "country": "Tonga",
+        "iso3": "TON",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 99.0,
+        "p_eff_pct": 97.52,
+        "cases": 12,
+        "inc_per_1m": 114.71
+      },
+      {
+        "country": "Russia",
+        "iso3": "RUS",
+        "year": 2023,
+        "mcv1_pct": 97.0,
+        "mcv2_pct": 95.0,
+        "p_eff_pct": 95.28,
+        "cases": 13083,
+        "inc_per_1m": 89.95
+      },
+      {
+        "country": "Saudi Arabia",
+        "iso3": "SAU",
+        "year": 2023,
+        "mcv1_pct": 97.0,
+        "mcv2_pct": 96.0,
+        "p_eff_pct": 95.41,
+        "cases": 2254,
+        "inc_per_1m": 67.76
+      },
+      {
+        "country": "Turkey",
+        "iso3": "TUR",
+        "year": 2023,
+        "mcv1_pct": 95.0,
+        "mcv2_pct": 94.0,
+        "p_eff_pct": 93.44,
+        "cases": 5088,
+        "inc_per_1m": 58.3
+      },
+      {
+        "country": "Malaysia",
+        "iso3": "MYS",
+        "year": 2023,
+        "mcv1_pct": 96.0,
+        "mcv2_pct": 95.0,
+        "p_eff_pct": 94.42,
+        "cases": 2002,
+        "inc_per_1m": 56.99
+      },
+      {
+        "country": "United Arab Emirates",
+        "iso3": "ARE",
+        "year": 2023,
+        "mcv1_pct": 98.0,
+        "mcv2_pct": 94.0,
+        "p_eff_pct": 95.99,
+        "cases": 484,
+        "inc_per_1m": 45.48
+      },
+      {
+        "country": "Qatar",
+        "iso3": "QAT",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 99.0,
+        "p_eff_pct": 97.52,
+        "cases": 127,
+        "inc_per_1m": 42.63
+      },
+      {
+        "country": "Sri Lanka",
+        "iso3": "LKA",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 99.0,
+        "p_eff_pct": 97.52,
+        "cases": 810,
+        "inc_per_1m": 35.26
+      },
+      {
+        "country": "Uzbekistan",
+        "iso3": "UZB",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 99.0,
+        "p_eff_pct": 97.52,
+        "cases": 1176,
+        "inc_per_1m": 32.99
+      },
+      {
+        "country": "Belarus",
+        "iso3": "BLR",
+        "year": 2023,
+        "mcv1_pct": 97.0,
+        "mcv2_pct": 95.0,
+        "p_eff_pct": 95.28,
+        "cases": 193,
+        "inc_per_1m": 21.17
+      }
+    ],
+    "countries": [
+      {
+        "country": "Afghanistan",
+        "iso3": "AFG",
+        "year": 2023,
+        "mcv1_pct": 57.0,
+        "mcv2_pct": 42.0,
+        "p_eff_pct": 54.12,
+        "cases": 2792,
+        "inc_per_1m": 67.35
+      },
+      {
+        "country": "Angola",
+        "iso3": "AGO",
+        "year": 2023,
+        "mcv1_pct": 63.0,
+        "mcv2_pct": 43.0,
+        "p_eff_pct": 59.36,
+        "cases": 3508,
+        "inc_per_1m": 95.46
+      },
+      {
+        "country": "Albania",
+        "iso3": "ALB",
+        "year": 2023,
+        "mcv1_pct": 83.0,
+        "mcv2_pct": 93.0,
+        "p_eff_pct": 81.75,
+        "cases": 13,
+        "inc_per_1m": 4.62
+      },
+      {
+        "country": "Andorra",
+        "iso3": "AND",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 96.0,
+        "p_eff_pct": 97.11,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "United Arab Emirates",
+        "iso3": "ARE",
+        "year": 2023,
+        "mcv1_pct": 98.0,
+        "mcv2_pct": 94.0,
+        "p_eff_pct": 95.99,
+        "cases": 484,
+        "inc_per_1m": 45.48
+      },
+      {
+        "country": "Argentina",
+        "iso3": "ARG",
+        "year": 2023,
+        "mcv1_pct": 80.0,
+        "mcv2_pct": 54.0,
+        "p_eff_pct": 75.29,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Armenia",
+        "iso3": "ARM",
+        "year": 2023,
+        "mcv1_pct": 96.0,
+        "mcv2_pct": 96.0,
+        "p_eff_pct": 94.56,
+        "cases": 554,
+        "inc_per_1m": 188.22
+      },
+      {
+        "country": "Antigua and Barbuda",
+        "iso3": "ATG",
+        "year": 2023,
+        "mcv1_pct": 94.0,
+        "mcv2_pct": 87.0,
+        "p_eff_pct": 91.64,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Australia",
+        "iso3": "AUS",
+        "year": 2023,
+        "mcv1_pct": 91.0,
+        "mcv2_pct": 93.0,
+        "p_eff_pct": 89.63,
+        "cases": 26,
+        "inc_per_1m": 0.98
+      },
+      {
+        "country": "Austria",
+        "iso3": "AUT",
+        "year": 2023,
+        "mcv1_pct": 91.0,
+        "mcv2_pct": 81.0,
+        "p_eff_pct": 88.28,
+        "cases": 186,
+        "inc_per_1m": 20.37
+      },
+      {
+        "country": "Azerbaijan",
+        "iso3": "AZE",
+        "year": 2023,
+        "mcv1_pct": 71.0,
+        "mcv2_pct": 88.0,
+        "p_eff_pct": 69.93,
+        "cases": 13207,
+        "inc_per_1m": 1279.97
+      },
+      {
+        "country": "Burundi",
+        "iso3": "BDI",
+        "year": 2023,
+        "mcv1_pct": 86.0,
+        "mcv2_pct": 80.0,
+        "p_eff_pct": 83.9,
+        "cases": 1684,
+        "inc_per_1m": 123.01
+      },
+      {
+        "country": "Belgium",
+        "iso3": "BEL",
+        "year": 2023,
+        "mcv1_pct": 96.0,
+        "mcv2_pct": 82.0,
+        "p_eff_pct": 92.67,
+        "cases": 67,
+        "inc_per_1m": 5.72
+      },
+      {
+        "country": "Benin",
+        "iso3": "BEN",
+        "year": 2023,
+        "mcv1_pct": 52.0,
+        "mcv2_pct": 0.0,
+        "p_eff_pct": 44.2,
+        "cases": 478,
+        "inc_per_1m": 33.87
+      },
+      {
+        "country": "Burkina Faso",
+        "iso3": "BFA",
+        "year": 2023,
+        "mcv1_pct": 88.0,
+        "mcv2_pct": 65.0,
+        "p_eff_pct": 83.58,
+        "cases": 680,
+        "inc_per_1m": 29.53
+      },
+      {
+        "country": "Bangladesh",
+        "iso3": "BGD",
+        "year": 2023,
+        "mcv1_pct": 96.0,
+        "mcv2_pct": 93.0,
+        "p_eff_pct": 94.15,
+        "cases": 281,
+        "inc_per_1m": 1.64
+      },
+      {
+        "country": "Bulgaria",
+        "iso3": "BGR",
+        "year": 2023,
+        "mcv1_pct": 92.0,
+        "mcv2_pct": 87.0,
+        "p_eff_pct": 89.95,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Bahrain",
+        "iso3": "BHR",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 99.0,
+        "p_eff_pct": 97.52,
+        "cases": 3,
+        "inc_per_1m": 1.91
+      },
+      {
+        "country": "Bahamas",
+        "iso3": "BHS",
+        "year": 2023,
+        "mcv1_pct": 86.0,
+        "mcv2_pct": 53.0,
+        "p_eff_pct": 80.25,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Bosnia and Herzegovina",
+        "iso3": "BIH",
+        "year": 2023,
+        "mcv1_pct": 55.0,
+        "mcv2_pct": 63.0,
+        "p_eff_pct": 54.18,
+        "cases": 13,
+        "inc_per_1m": 4.08
+      },
+      {
+        "country": "Belarus",
+        "iso3": "BLR",
+        "year": 2023,
+        "mcv1_pct": 97.0,
+        "mcv2_pct": 95.0,
+        "p_eff_pct": 95.28,
+        "cases": 193,
+        "inc_per_1m": 21.17
+      },
+      {
+        "country": "Belize",
+        "iso3": "BLZ",
+        "year": 2023,
+        "mcv1_pct": 93.0,
+        "mcv2_pct": 88.0,
+        "p_eff_pct": 90.93,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Bolivia",
+        "iso3": "BOL",
+        "year": 2023,
+        "mcv1_pct": 68.0,
+        "mcv2_pct": 50.0,
+        "p_eff_pct": 64.55,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Brazil",
+        "iso3": "BRA",
+        "year": 2023,
+        "mcv1_pct": 90.0,
+        "mcv2_pct": 69.0,
+        "p_eff_pct": 85.81,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Barbados",
+        "iso3": "BRB",
+        "year": 2023,
+        "mcv1_pct": 89.0,
+        "mcv2_pct": 76.0,
+        "p_eff_pct": 85.91,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Brunei",
+        "iso3": "BRN",
+        "year": 2023,
+        "mcv1_pct": 97.0,
+        "mcv2_pct": 99.0,
+        "p_eff_pct": 95.55,
+        "cases": 1,
+        "inc_per_1m": 2.18
+      },
+      {
+        "country": "Bhutan",
+        "iso3": "BTN",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 97.0,
+        "p_eff_pct": 97.25,
+        "cases": 10,
+        "inc_per_1m": 12.72
+      },
+      {
+        "country": "Botswana",
+        "iso3": "BWA",
+        "year": 2023,
+        "mcv1_pct": 97.0,
+        "mcv2_pct": 79.0,
+        "p_eff_pct": 93.12,
+        "cases": 63,
+        "inc_per_1m": 25.4
+      },
+      {
+        "country": "Central African Republic",
+        "iso3": "CAF",
+        "year": 2023,
+        "mcv1_pct": 39.0,
+        "mcv2_pct": 0.0,
+        "p_eff_pct": 33.15,
+        "cases": 3841,
+        "inc_per_1m": 745.48
+      },
+      {
+        "country": "Canada",
+        "iso3": "CAN",
+        "year": 2023,
+        "mcv1_pct": 92.0,
+        "mcv2_pct": 79.0,
+        "p_eff_pct": 88.87,
+        "cases": 12,
+        "inc_per_1m": 0.31
+      },
+      {
+        "country": "Switzerland",
+        "iso3": "CHE",
+        "year": 2023,
+        "mcv1_pct": 95.0,
+        "mcv2_pct": 91.0,
+        "p_eff_pct": 93.03,
+        "cases": 52,
+        "inc_per_1m": 5.86
+      },
+      {
+        "country": "Chile",
+        "iso3": "CHL",
+        "year": 2023,
+        "mcv1_pct": 94.0,
+        "mcv2_pct": 70.0,
+        "p_eff_pct": 89.35,
+        "cases": 1,
+        "inc_per_1m": 0.05
+      },
+      {
+        "country": "China",
+        "iso3": "CHN",
+        "year": 2023,
+        "mcv1_pct": 95.0,
+        "mcv2_pct": 95.0,
+        "p_eff_pct": 93.58,
+        "cases": 621,
+        "inc_per_1m": 0.44
+      },
+      {
+        "country": "Cote d'Ivoire",
+        "iso3": "CIV",
+        "year": 2023,
+        "mcv1_pct": 63.0,
+        "mcv2_pct": 32.0,
+        "p_eff_pct": 57.87,
+        "cases": 1361,
+        "inc_per_1m": 43.67
+      },
+      {
+        "country": "Cameroon",
+        "iso3": "CMR",
+        "year": 2023,
+        "mcv1_pct": 71.0,
+        "mcv2_pct": 45.0,
+        "p_eff_pct": 66.42,
+        "cases": 6105,
+        "inc_per_1m": 215.17
+      },
+      {
+        "country": "Democratic Republic of Congo",
+        "iso3": "COD",
+        "year": 2023,
+        "mcv1_pct": 52.0,
+        "mcv2_pct": 18.0,
+        "p_eff_pct": 46.63,
+        "cases": 311500,
+        "inc_per_1m": 2944.52
+      },
+      {
+        "country": "Congo",
+        "iso3": "COG",
+        "year": 2023,
+        "mcv1_pct": 65.0,
+        "mcv2_pct": 34.0,
+        "p_eff_pct": 59.84,
+        "cases": 385,
+        "inc_per_1m": 62.27
+      },
+      {
+        "country": "Colombia",
+        "iso3": "COL",
+        "year": 2023,
+        "mcv1_pct": 93.0,
+        "mcv2_pct": 84.0,
+        "p_eff_pct": 90.39,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Comoros",
+        "iso3": "COM",
+        "year": 2023,
+        "mcv1_pct": 70.0,
+        "mcv2_pct": 70.0,
+        "p_eff_pct": 68.95,
+        "cases": 51,
+        "inc_per_1m": 59.97
+      },
+      {
+        "country": "Cape Verde",
+        "iso3": "CPV",
+        "year": 2023,
+        "mcv1_pct": 95.0,
+        "mcv2_pct": 86.0,
+        "p_eff_pct": 92.36,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Costa Rica",
+        "iso3": "CRI",
+        "year": 2023,
+        "mcv1_pct": 93.0,
+        "mcv2_pct": 83.0,
+        "p_eff_pct": 90.25,
+        "cases": 1,
+        "inc_per_1m": 0.2
+      },
+      {
+        "country": "Cuba",
+        "iso3": "CUB",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 99.0,
+        "p_eff_pct": 97.52,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Cyprus",
+        "iso3": "CYP",
+        "year": 2023,
+        "mcv1_pct": 82.0,
+        "mcv2_pct": 80.0,
+        "p_eff_pct": 80.5,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Czechia",
+        "iso3": "CZE",
+        "year": 2023,
+        "mcv1_pct": 87.0,
+        "mcv2_pct": 87.0,
+        "p_eff_pct": 85.69,
+        "cases": 1,
+        "inc_per_1m": 0.09
+      },
+      {
+        "country": "Germany",
+        "iso3": "DEU",
+        "year": 2023,
+        "mcv1_pct": 96.0,
+        "mcv2_pct": 91.0,
+        "p_eff_pct": 93.88,
+        "cases": 79,
+        "inc_per_1m": 0.93
+      },
+      {
+        "country": "Djibouti",
+        "iso3": "DJI",
+        "year": 2023,
+        "mcv1_pct": 76.0,
+        "mcv2_pct": 64.0,
+        "p_eff_pct": 73.24,
+        "cases": 446,
+        "inc_per_1m": 386.83
+      },
+      {
+        "country": "Dominica",
+        "iso3": "DMA",
+        "year": 2023,
+        "mcv1_pct": 84.0,
+        "mcv2_pct": 81.0,
+        "p_eff_pct": 82.34,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Denmark",
+        "iso3": "DNK",
+        "year": 2023,
+        "mcv1_pct": 95.0,
+        "mcv2_pct": 93.0,
+        "p_eff_pct": 93.3,
+        "cases": 9,
+        "inc_per_1m": 1.51
+      },
+      {
+        "country": "Dominican Republic",
+        "iso3": "DOM",
+        "year": 2023,
+        "mcv1_pct": 94.0,
+        "mcv2_pct": 70.0,
+        "p_eff_pct": 89.35,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Algeria",
+        "iso3": "DZA",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 93.0,
+        "p_eff_pct": 96.7,
+        "cases": 203,
+        "inc_per_1m": 4.4
+      },
+      {
+        "country": "Ecuador",
+        "iso3": "ECU",
+        "year": 2023,
+        "mcv1_pct": 81.0,
+        "mcv2_pct": 67.0,
+        "p_eff_pct": 77.9,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Egypt",
+        "iso3": "EGY",
+        "year": 2023,
+        "mcv1_pct": 96.0,
+        "mcv2_pct": 95.0,
+        "p_eff_pct": 94.42,
+        "cases": 267,
+        "inc_per_1m": 2.33
+      },
+      {
+        "country": "Eritrea",
+        "iso3": "ERI",
+        "year": 2023,
+        "mcv1_pct": 93.0,
+        "mcv2_pct": 85.0,
+        "p_eff_pct": 90.53,
+        "cases": 54,
+        "inc_per_1m": 15.56
+      },
+      {
+        "country": "Spain",
+        "iso3": "ESP",
+        "year": 2023,
+        "mcv1_pct": 96.0,
+        "mcv2_pct": 92.0,
+        "p_eff_pct": 94.02,
+        "cases": 15,
+        "inc_per_1m": 0.31
+      },
+      {
+        "country": "Estonia",
+        "iso3": "EST",
+        "year": 2023,
+        "mcv1_pct": 85.0,
+        "mcv2_pct": 77.0,
+        "p_eff_pct": 82.64,
+        "cases": 4,
+        "inc_per_1m": 2.93
+      },
+      {
+        "country": "Ethiopia",
+        "iso3": "ETH",
+        "year": 2023,
+        "mcv1_pct": 71.0,
+        "mcv2_pct": 62.0,
+        "p_eff_pct": 68.72,
+        "cases": 24038,
+        "inc_per_1m": 186.79
+      },
+      {
+        "country": "Finland",
+        "iso3": "FIN",
+        "year": 2023,
+        "mcv1_pct": 94.0,
+        "mcv2_pct": 92.0,
+        "p_eff_pct": 92.32,
+        "cases": 1,
+        "inc_per_1m": 0.18
+      },
+      {
+        "country": "France",
+        "iso3": "FRA",
+        "year": 2023,
+        "mcv1_pct": 95.0,
+        "mcv2_pct": 93.0,
+        "p_eff_pct": 93.3,
+        "cases": 117,
+        "inc_per_1m": 1.76
+      },
+      {
+        "country": "Micronesia (country)",
+        "iso3": "FSM",
+        "year": 2023,
+        "mcv1_pct": 86.0,
+        "mcv2_pct": 59.0,
+        "p_eff_pct": 81.06,
+        "cases": 1,
+        "inc_per_1m": 8.88
+      },
+      {
+        "country": "Gabon",
+        "iso3": "GAB",
+        "year": 2023,
+        "mcv1_pct": 66.0,
+        "mcv2_pct": 0.0,
+        "p_eff_pct": 56.1,
+        "cases": 1167,
+        "inc_per_1m": 469.66
+      },
+      {
+        "country": "United Kingdom",
+        "iso3": "GBR",
+        "year": 2023,
+        "mcv1_pct": 90.0,
+        "mcv2_pct": 85.0,
+        "p_eff_pct": 87.98,
+        "cases": 493,
+        "inc_per_1m": 7.18
+      },
+      {
+        "country": "Georgia",
+        "iso3": "GEO",
+        "year": 2023,
+        "mcv1_pct": 95.0,
+        "mcv2_pct": 86.0,
+        "p_eff_pct": 92.36,
+        "cases": 39,
+        "inc_per_1m": 10.24
+      },
+      {
+        "country": "Ghana",
+        "iso3": "GHA",
+        "year": 2023,
+        "mcv1_pct": 88.0,
+        "mcv2_pct": 82.0,
+        "p_eff_pct": 85.87,
+        "cases": 2282,
+        "inc_per_1m": 67.54
+      },
+      {
+        "country": "Guinea",
+        "iso3": "GIN",
+        "year": 2023,
+        "mcv1_pct": 52.0,
+        "mcv2_pct": 26.0,
+        "p_eff_pct": 47.71,
+        "cases": 94,
+        "inc_per_1m": 6.53
+      },
+      {
+        "country": "Gambia",
+        "iso3": "GMB",
+        "year": 2023,
+        "mcv1_pct": 80.0,
+        "mcv2_pct": 73.0,
+        "p_eff_pct": 77.86,
+        "cases": 38,
+        "inc_per_1m": 14.09
+      },
+      {
+        "country": "Guinea-Bissau",
+        "iso3": "GNB",
+        "year": 2023,
+        "mcv1_pct": 83.0,
+        "mcv2_pct": 37.0,
+        "p_eff_pct": 75.55,
+        "cases": 5,
+        "inc_per_1m": 2.32
+      },
+      {
+        "country": "Equatorial Guinea",
+        "iso3": "GNQ",
+        "year": 2023,
+        "mcv1_pct": 61.0,
+        "mcv2_pct": 28.0,
+        "p_eff_pct": 55.63,
+        "cases": 270,
+        "inc_per_1m": 146.14
+      },
+      {
+        "country": "Greece",
+        "iso3": "GRC",
+        "year": 2023,
+        "mcv1_pct": 91.0,
+        "mcv2_pct": 71.0,
+        "p_eff_pct": 86.94,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Grenada",
+        "iso3": "GRD",
+        "year": 2023,
+        "mcv1_pct": 82.0,
+        "mcv2_pct": 84.0,
+        "p_eff_pct": 80.77,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Guatemala",
+        "iso3": "GTM",
+        "year": 2023,
+        "mcv1_pct": 89.0,
+        "mcv2_pct": 78.0,
+        "p_eff_pct": 86.18,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Guyana",
+        "iso3": "GUY",
+        "year": 2023,
+        "mcv1_pct": 98.0,
+        "mcv2_pct": 99.0,
+        "p_eff_pct": 96.53,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Croatia",
+        "iso3": "HRV",
+        "year": 2023,
+        "mcv1_pct": 90.0,
+        "mcv2_pct": 90.0,
+        "p_eff_pct": 88.65,
+        "cases": 3,
+        "inc_per_1m": 0.77
+      },
+      {
+        "country": "Hungary",
+        "iso3": "HUN",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 99.0,
+        "p_eff_pct": 97.52,
+        "cases": 1,
+        "inc_per_1m": 0.1
+      },
+      {
+        "country": "Indonesia",
+        "iso3": "IDN",
+        "year": 2023,
+        "mcv1_pct": 82.0,
+        "mcv2_pct": 69.0,
+        "p_eff_pct": 79.01,
+        "cases": 18063,
+        "inc_per_1m": 64.24
+      },
+      {
+        "country": "India",
+        "iso3": "IND",
+        "year": 2023,
+        "mcv1_pct": 93.0,
+        "mcv2_pct": 90.0,
+        "p_eff_pct": 91.2,
+        "cases": 65150,
+        "inc_per_1m": 45.3
+      },
+      {
+        "country": "Ireland",
+        "iso3": "IRL",
+        "year": 2023,
+        "mcv1_pct": 89.0,
+        "mcv2_pct": 89.0,
+        "p_eff_pct": 87.66,
+        "cases": 4,
+        "inc_per_1m": 0.77
+      },
+      {
+        "country": "Iran",
+        "iso3": "IRN",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 99.0,
+        "p_eff_pct": 97.52,
+        "cases": 648,
+        "inc_per_1m": 7.15
+      },
+      {
+        "country": "Iraq",
+        "iso3": "IRQ",
+        "year": 2023,
+        "mcv1_pct": 96.0,
+        "mcv2_pct": 83.0,
+        "p_eff_pct": 92.8,
+        "cases": 12331,
+        "inc_per_1m": 273.57
+      },
+      {
+        "country": "Iceland",
+        "iso3": "ISL",
+        "year": 2023,
+        "mcv1_pct": 91.0,
+        "mcv2_pct": 89.0,
+        "p_eff_pct": 89.36,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Italy",
+        "iso3": "ITA",
+        "year": 2023,
+        "mcv1_pct": 95.0,
+        "mcv2_pct": 85.0,
+        "p_eff_pct": 92.22,
+        "cases": 44,
+        "inc_per_1m": 0.74
+      },
+      {
+        "country": "Jamaica",
+        "iso3": "JAM",
+        "year": 2023,
+        "mcv1_pct": 93.0,
+        "mcv2_pct": 89.0,
+        "p_eff_pct": 91.06,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Kazakhstan",
+        "iso3": "KAZ",
+        "year": 2023,
+        "mcv1_pct": 69.0,
+        "mcv2_pct": 67.0,
+        "p_eff_pct": 67.69,
+        "cases": 15111,
+        "inc_per_1m": 743.28
+      },
+      {
+        "country": "Kenya",
+        "iso3": "KEN",
+        "year": 2023,
+        "mcv1_pct": 85.0,
+        "mcv2_pct": 76.0,
+        "p_eff_pct": 82.51,
+        "cases": 896,
+        "inc_per_1m": 16.19
+      },
+      {
+        "country": "Kyrgyzstan",
+        "iso3": "KGZ",
+        "year": 2023,
+        "mcv1_pct": 96.0,
+        "mcv2_pct": 93.0,
+        "p_eff_pct": 94.15,
+        "cases": 7046,
+        "inc_per_1m": 996.11
+      },
+      {
+        "country": "Cambodia",
+        "iso3": "KHM",
+        "year": 2023,
+        "mcv1_pct": 79.0,
+        "mcv2_pct": 64.0,
+        "p_eff_pct": 75.79,
+        "cases": 11,
+        "inc_per_1m": 0.63
+      },
+      {
+        "country": "Saint Kitts and Nevis",
+        "iso3": "KNA",
+        "year": 2023,
+        "mcv1_pct": 95.0,
+        "mcv2_pct": 94.0,
+        "p_eff_pct": 93.44,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "South Korea",
+        "iso3": "KOR",
+        "year": 2023,
+        "mcv1_pct": 97.0,
+        "mcv2_pct": 96.0,
+        "p_eff_pct": 95.41,
+        "cases": 7,
+        "inc_per_1m": 0.14
+      },
+      {
+        "country": "Kuwait",
+        "iso3": "KWT",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 91.0,
+        "p_eff_pct": 96.44,
+        "cases": 6,
+        "inc_per_1m": 1.24
+      },
+      {
+        "country": "Laos",
+        "iso3": "LAO",
+        "year": 2023,
+        "mcv1_pct": 69.0,
+        "mcv2_pct": 59.0,
+        "p_eff_pct": 66.61,
+        "cases": 2,
+        "inc_per_1m": 0.26
+      },
+      {
+        "country": "Lebanon",
+        "iso3": "LBN",
+        "year": 2023,
+        "mcv1_pct": 67.0,
+        "mcv2_pct": 59.0,
+        "p_eff_pct": 64.92,
+        "cases": 346,
+        "inc_per_1m": 59.93
+      },
+      {
+        "country": "Liberia",
+        "iso3": "LBR",
+        "year": 2023,
+        "mcv1_pct": 82.0,
+        "mcv2_pct": 60.0,
+        "p_eff_pct": 77.8,
+        "cases": 4604,
+        "inc_per_1m": 838.15
+      },
+      {
+        "country": "Libya",
+        "iso3": "LBY",
+        "year": 2023,
+        "mcv1_pct": 73.0,
+        "mcv2_pct": 72.0,
+        "p_eff_pct": 71.77,
+        "cases": 257,
+        "inc_per_1m": 35.18
+      },
+      {
+        "country": "Saint Lucia",
+        "iso3": "LCA",
+        "year": 2023,
+        "mcv1_pct": 85.0,
+        "mcv2_pct": 83.0,
+        "p_eff_pct": 83.45,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Sri Lanka",
+        "iso3": "LKA",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 99.0,
+        "p_eff_pct": 97.52,
+        "cases": 810,
+        "inc_per_1m": 35.26
+      },
+      {
+        "country": "Lesotho",
+        "iso3": "LSO",
+        "year": 2023,
+        "mcv1_pct": 76.0,
+        "mcv2_pct": 72.0,
+        "p_eff_pct": 74.32,
+        "cases": 17,
+        "inc_per_1m": 7.35
+      },
+      {
+        "country": "Lithuania",
+        "iso3": "LTU",
+        "year": 2023,
+        "mcv1_pct": 87.0,
+        "mcv2_pct": 86.0,
+        "p_eff_pct": 85.56,
+        "cases": 3,
+        "inc_per_1m": 1.05
+      },
+      {
+        "country": "Luxembourg",
+        "iso3": "LUX",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 94.0,
+        "p_eff_pct": 96.84,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Latvia",
+        "iso3": "LVA",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 92.0,
+        "p_eff_pct": 96.57,
+        "cases": 1,
+        "inc_per_1m": 0.53
+      },
+      {
+        "country": "Monaco",
+        "iso3": "MCO",
+        "year": 2023,
+        "mcv1_pct": 88.0,
+        "mcv2_pct": 80.0,
+        "p_eff_pct": 85.6,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Moldova",
+        "iso3": "MDA",
+        "year": 2023,
+        "mcv1_pct": 85.0,
+        "mcv2_pct": 93.0,
+        "p_eff_pct": 83.72,
+        "cases": 3,
+        "inc_per_1m": 0.98
+      },
+      {
+        "country": "Madagascar",
+        "iso3": "MDG",
+        "year": 2023,
+        "mcv1_pct": 51.0,
+        "mcv2_pct": 47.0,
+        "p_eff_pct": 49.7,
+        "cases": 355,
+        "inc_per_1m": 11.38
+      },
+      {
+        "country": "Maldives",
+        "iso3": "MDV",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 99.0,
+        "p_eff_pct": 97.52,
+        "cases": 5,
+        "inc_per_1m": 9.51
+      },
+      {
+        "country": "Mexico",
+        "iso3": "MEX",
+        "year": 2023,
+        "mcv1_pct": 76.0,
+        "mcv2_pct": 74.0,
+        "p_eff_pct": 74.59,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Marshall Islands",
+        "iso3": "MHL",
+        "year": 2023,
+        "mcv1_pct": 88.0,
+        "mcv2_pct": 61.0,
+        "p_eff_pct": 83.03,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "North Macedonia",
+        "iso3": "MKD",
+        "year": 2023,
+        "mcv1_pct": 73.0,
+        "mcv2_pct": 88.0,
+        "p_eff_pct": 71.91,
+        "cases": 1,
+        "inc_per_1m": 0.55
+      },
+      {
+        "country": "Mali",
+        "iso3": "MLI",
+        "year": 2023,
+        "mcv1_pct": 68.0,
+        "mcv2_pct": 41.0,
+        "p_eff_pct": 63.34,
+        "cases": 364,
+        "inc_per_1m": 15.31
+      },
+      {
+        "country": "Malta",
+        "iso3": "MLT",
+        "year": 2023,
+        "mcv1_pct": 95.0,
+        "mcv2_pct": 84.0,
+        "p_eff_pct": 92.09,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Myanmar",
+        "iso3": "MMR",
+        "year": 2023,
+        "mcv1_pct": 73.0,
+        "mcv2_pct": 66.0,
+        "p_eff_pct": 70.96,
+        "cases": 15,
+        "inc_per_1m": 0.28
+      },
+      {
+        "country": "Montenegro",
+        "iso3": "MNE",
+        "year": 2023,
+        "mcv1_pct": 24.0,
+        "mcv2_pct": 69.0,
+        "p_eff_pct": 23.64,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Mongolia",
+        "iso3": "MNG",
+        "year": 2023,
+        "mcv1_pct": 96.0,
+        "mcv2_pct": 96.0,
+        "p_eff_pct": 94.56,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Mozambique",
+        "iso3": "MOZ",
+        "year": 2023,
+        "mcv1_pct": 65.0,
+        "mcv2_pct": 44.0,
+        "p_eff_pct": 61.19,
+        "cases": 656,
+        "inc_per_1m": 19.5
+      },
+      {
+        "country": "Mauritania",
+        "iso3": "MRT",
+        "year": 2023,
+        "mcv1_pct": 92.0,
+        "mcv2_pct": 24.0,
+        "p_eff_pct": 81.44,
+        "cases": 339,
+        "inc_per_1m": 67.5
+      },
+      {
+        "country": "Mauritius",
+        "iso3": "MUS",
+        "year": 2023,
+        "mcv1_pct": 96.0,
+        "mcv2_pct": 94.0,
+        "p_eff_pct": 94.29,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Malawi",
+        "iso3": "MWI",
+        "year": 2023,
+        "mcv1_pct": 87.0,
+        "mcv2_pct": 65.0,
+        "p_eff_pct": 82.72,
+        "cases": 173,
+        "inc_per_1m": 8.2
+      },
+      {
+        "country": "Malaysia",
+        "iso3": "MYS",
+        "year": 2023,
+        "mcv1_pct": 96.0,
+        "mcv2_pct": 95.0,
+        "p_eff_pct": 94.42,
+        "cases": 2002,
+        "inc_per_1m": 56.99
+      },
+      {
+        "country": "Namibia",
+        "iso3": "NAM",
+        "year": 2023,
+        "mcv1_pct": 86.0,
+        "mcv2_pct": 62.0,
+        "p_eff_pct": 81.47,
+        "cases": 42,
+        "inc_per_1m": 14.17
+      },
+      {
+        "country": "Niger",
+        "iso3": "NER",
+        "year": 2023,
+        "mcv1_pct": 80.0,
+        "mcv2_pct": 68.0,
+        "p_eff_pct": 77.18,
+        "cases": 1708,
+        "inc_per_1m": 65.29
+      },
+      {
+        "country": "Nigeria",
+        "iso3": "NGA",
+        "year": 2023,
+        "mcv1_pct": 54.0,
+        "mcv2_pct": 33.0,
+        "p_eff_pct": 50.36,
+        "cases": 20143,
+        "inc_per_1m": 88.39
+      },
+      {
+        "country": "Nicaragua",
+        "iso3": "NIC",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 98.0,
+        "p_eff_pct": 97.38,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Netherlands",
+        "iso3": "NLD",
+        "year": 2023,
+        "mcv1_pct": 89.0,
+        "mcv2_pct": 81.0,
+        "p_eff_pct": 86.59,
+        "cases": 7,
+        "inc_per_1m": 0.39
+      },
+      {
+        "country": "Norway",
+        "iso3": "NOR",
+        "year": 2023,
+        "mcv1_pct": 96.0,
+        "mcv2_pct": 94.0,
+        "p_eff_pct": 94.29,
+        "cases": 2,
+        "inc_per_1m": 0.36
+      },
+      {
+        "country": "Nepal",
+        "iso3": "NPL",
+        "year": 2023,
+        "mcv1_pct": 93.0,
+        "mcv2_pct": 89.0,
+        "p_eff_pct": 91.06,
+        "cases": 963,
+        "inc_per_1m": 32.43
+      },
+      {
+        "country": "Oman",
+        "iso3": "OMN",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 99.0,
+        "p_eff_pct": 97.52,
+        "cases": 25,
+        "inc_per_1m": 4.95
+      },
+      {
+        "country": "Pakistan",
+        "iso3": "PAK",
+        "year": 2023,
+        "mcv1_pct": 84.0,
+        "mcv2_pct": 80.0,
+        "p_eff_pct": 82.2,
+        "cases": 17722,
+        "inc_per_1m": 71.6
+      },
+      {
+        "country": "Peru",
+        "iso3": "PER",
+        "year": 2023,
+        "mcv1_pct": 84.0,
+        "mcv2_pct": 66.0,
+        "p_eff_pct": 80.31,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Philippines",
+        "iso3": "PHL",
+        "year": 2023,
+        "mcv1_pct": 81.0,
+        "mcv2_pct": 69.0,
+        "p_eff_pct": 78.16,
+        "cases": 2892,
+        "inc_per_1m": 25.17
+      },
+      {
+        "country": "Palau",
+        "iso3": "PLW",
+        "year": 2023,
+        "mcv1_pct": 96.0,
+        "mcv2_pct": 89.0,
+        "p_eff_pct": 93.61,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Papua New Guinea",
+        "iso3": "PNG",
+        "year": 2023,
+        "mcv1_pct": 52.0,
+        "mcv2_pct": 41.0,
+        "p_eff_pct": 49.73,
+        "cases": 12,
+        "inc_per_1m": 1.15
+      },
+      {
+        "country": "Poland",
+        "iso3": "POL",
+        "year": 2023,
+        "mcv1_pct": 92.0,
+        "mcv2_pct": 79.0,
+        "p_eff_pct": 88.87,
+        "cases": 35,
+        "inc_per_1m": 0.9
+      },
+      {
+        "country": "North Korea",
+        "iso3": "PRK",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 99.0,
+        "p_eff_pct": 97.52,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Portugal",
+        "iso3": "PRT",
+        "year": 2023,
+        "mcv1_pct": 98.0,
+        "mcv2_pct": 95.0,
+        "p_eff_pct": 96.12,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Paraguay",
+        "iso3": "PRY",
+        "year": 2023,
+        "mcv1_pct": 83.0,
+        "mcv2_pct": 57.0,
+        "p_eff_pct": 78.24,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Palestine",
+        "iso3": "PSE",
+        "year": 2023,
+        "mcv1_pct": 89.0,
+        "mcv2_pct": 89.0,
+        "p_eff_pct": 87.66,
+        "cases": 3,
+        "inc_per_1m": 0.55
+      },
+      {
+        "country": "Qatar",
+        "iso3": "QAT",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 99.0,
+        "p_eff_pct": 97.52,
+        "cases": 127,
+        "inc_per_1m": 42.63
+      },
+      {
+        "country": "Romania",
+        "iso3": "ROU",
+        "year": 2023,
+        "mcv1_pct": 78.0,
+        "mcv2_pct": 62.0,
+        "p_eff_pct": 74.67,
+        "cases": 3677,
+        "inc_per_1m": 192.33
+      },
+      {
+        "country": "Russia",
+        "iso3": "RUS",
+        "year": 2023,
+        "mcv1_pct": 97.0,
+        "mcv2_pct": 95.0,
+        "p_eff_pct": 95.28,
+        "cases": 13083,
+        "inc_per_1m": 89.95
+      },
+      {
+        "country": "Rwanda",
+        "iso3": "RWA",
+        "year": 2023,
+        "mcv1_pct": 96.0,
+        "mcv2_pct": 88.0,
+        "p_eff_pct": 93.48,
+        "cases": 108,
+        "inc_per_1m": 7.74
+      },
+      {
+        "country": "Saudi Arabia",
+        "iso3": "SAU",
+        "year": 2023,
+        "mcv1_pct": 97.0,
+        "mcv2_pct": 96.0,
+        "p_eff_pct": 95.41,
+        "cases": 2254,
+        "inc_per_1m": 67.76
+      },
+      {
+        "country": "Sudan",
+        "iso3": "SDN",
+        "year": 2023,
+        "mcv1_pct": 51.0,
+        "mcv2_pct": 38.0,
+        "p_eff_pct": 48.48,
+        "cases": 1377,
+        "inc_per_1m": 27.52
+      },
+      {
+        "country": "Senegal",
+        "iso3": "SEN",
+        "year": 2023,
+        "mcv1_pct": 87.0,
+        "mcv2_pct": 74.0,
+        "p_eff_pct": 83.94,
+        "cases": 564,
+        "inc_per_1m": 31.2
+      },
+      {
+        "country": "Solomon Islands",
+        "iso3": "SLB",
+        "year": 2023,
+        "mcv1_pct": 68.0,
+        "mcv2_pct": 48.0,
+        "p_eff_pct": 64.28,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Sierra Leone",
+        "iso3": "SLE",
+        "year": 2023,
+        "mcv1_pct": 90.0,
+        "mcv2_pct": 73.0,
+        "p_eff_pct": 86.36,
+        "cases": 645,
+        "inc_per_1m": 76.24
+      },
+      {
+        "country": "El Salvador",
+        "iso3": "SLV",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 71.0,
+        "p_eff_pct": 93.73,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "San Marino",
+        "iso3": "SMR",
+        "year": 2023,
+        "mcv1_pct": 89.0,
+        "mcv2_pct": 79.0,
+        "p_eff_pct": 86.31,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Somalia",
+        "iso3": "SOM",
+        "year": 2023,
+        "mcv1_pct": 63.0,
+        "mcv2_pct": 18.0,
+        "p_eff_pct": 55.98,
+        "cases": 3167,
+        "inc_per_1m": 172.51
+      },
+      {
+        "country": "Serbia",
+        "iso3": "SRB",
+        "year": 2023,
+        "mcv1_pct": 84.0,
+        "mcv2_pct": 91.0,
+        "p_eff_pct": 82.74,
+        "cases": 50,
+        "inc_per_1m": 7.38
+      },
+      {
+        "country": "South Sudan",
+        "iso3": "SSD",
+        "year": 2023,
+        "mcv1_pct": 72.0,
+        "mcv2_pct": 0.0,
+        "p_eff_pct": 61.2,
+        "cases": 7957,
+        "inc_per_1m": 692.92
+      },
+      {
+        "country": "Suriname",
+        "iso3": "SUR",
+        "year": 2023,
+        "mcv1_pct": 71.0,
+        "mcv2_pct": 52.0,
+        "p_eff_pct": 67.37,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Slovakia",
+        "iso3": "SVK",
+        "year": 2023,
+        "mcv1_pct": 94.0,
+        "mcv2_pct": 95.0,
+        "p_eff_pct": 92.59,
+        "cases": 6,
+        "inc_per_1m": 1.09
+      },
+      {
+        "country": "Slovenia",
+        "iso3": "SVN",
+        "year": 2023,
+        "mcv1_pct": 95.0,
+        "mcv2_pct": 89.0,
+        "p_eff_pct": 92.77,
+        "cases": 1,
+        "inc_per_1m": 0.47
+      },
+      {
+        "country": "Sweden",
+        "iso3": "SWE",
+        "year": 2023,
+        "mcv1_pct": 93.0,
+        "mcv2_pct": 92.0,
+        "p_eff_pct": 91.47,
+        "cases": 11,
+        "inc_per_1m": 1.04
+      },
+      {
+        "country": "Eswatini",
+        "iso3": "SWZ",
+        "year": 2023,
+        "mcv1_pct": 85.0,
+        "mcv2_pct": 82.0,
+        "p_eff_pct": 83.32,
+        "cases": 3,
+        "inc_per_1m": 2.44
+      },
+      {
+        "country": "Seychelles",
+        "iso3": "SYC",
+        "year": 2023,
+        "mcv1_pct": 93.0,
+        "mcv2_pct": 89.0,
+        "p_eff_pct": 91.06,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Syria",
+        "iso3": "SYR",
+        "year": 2023,
+        "mcv1_pct": 74.0,
+        "mcv2_pct": 64.0,
+        "p_eff_pct": 71.54,
+        "cases": 744,
+        "inc_per_1m": 31.53
+      },
+      {
+        "country": "Chad",
+        "iso3": "TCD",
+        "year": 2023,
+        "mcv1_pct": 63.0,
+        "mcv2_pct": 35.0,
+        "p_eff_pct": 58.27,
+        "cases": 11862,
+        "inc_per_1m": 614.0
+      },
+      {
+        "country": "Togo",
+        "iso3": "TGO",
+        "year": 2023,
+        "mcv1_pct": 79.0,
+        "mcv2_pct": 60.0,
+        "p_eff_pct": 75.25,
+        "cases": 686,
+        "inc_per_1m": 83.42
+      },
+      {
+        "country": "Thailand",
+        "iso3": "THA",
+        "year": 2023,
+        "mcv1_pct": 93.0,
+        "mcv2_pct": 87.0,
+        "p_eff_pct": 90.8,
+        "cases": 64,
+        "inc_per_1m": 0.89
+      },
+      {
+        "country": "Tajikistan",
+        "iso3": "TJK",
+        "year": 2023,
+        "mcv1_pct": 80.0,
+        "mcv2_pct": 78.0,
+        "p_eff_pct": 78.53,
+        "cases": 294,
+        "inc_per_1m": 28.3
+      },
+      {
+        "country": "Turkmenistan",
+        "iso3": "TKM",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 99.0,
+        "p_eff_pct": 97.52,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "East Timor",
+        "iso3": "TLS",
+        "year": 2023,
+        "mcv1_pct": 72.0,
+        "mcv2_pct": 72.0,
+        "p_eff_pct": 70.92,
+        "cases": 7,
+        "inc_per_1m": 5.06
+      },
+      {
+        "country": "Tonga",
+        "iso3": "TON",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 99.0,
+        "p_eff_pct": 97.52,
+        "cases": 12,
+        "inc_per_1m": 114.71
+      },
+      {
+        "country": "Trinidad and Tobago",
+        "iso3": "TTO",
+        "year": 2023,
+        "mcv1_pct": 90.0,
+        "mcv2_pct": 91.0,
+        "p_eff_pct": 88.65,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Tunisia",
+        "iso3": "TUN",
+        "year": 2023,
+        "mcv1_pct": 96.0,
+        "mcv2_pct": 97.0,
+        "p_eff_pct": 94.56,
+        "cases": 10,
+        "inc_per_1m": 0.82
+      },
+      {
+        "country": "Turkey",
+        "iso3": "TUR",
+        "year": 2023,
+        "mcv1_pct": 95.0,
+        "mcv2_pct": 94.0,
+        "p_eff_pct": 93.44,
+        "cases": 5088,
+        "inc_per_1m": 58.3
+      },
+      {
+        "country": "Tanzania",
+        "iso3": "TZA",
+        "year": 2023,
+        "mcv1_pct": 84.0,
+        "mcv2_pct": 74.0,
+        "p_eff_pct": 81.39,
+        "cases": 2887,
+        "inc_per_1m": 43.34
+      },
+      {
+        "country": "Uganda",
+        "iso3": "UGA",
+        "year": 2023,
+        "mcv1_pct": 91.0,
+        "mcv2_pct": 21.0,
+        "p_eff_pct": 80.19,
+        "cases": 399,
+        "inc_per_1m": 8.2
+      },
+      {
+        "country": "Ukraine",
+        "iso3": "UKR",
+        "year": 2023,
+        "mcv1_pct": 92.0,
+        "mcv2_pct": 87.0,
+        "p_eff_pct": 89.95,
+        "cases": 66,
+        "inc_per_1m": 1.75
+      },
+      {
+        "country": "Uruguay",
+        "iso3": "URY",
+        "year": 2023,
+        "mcv1_pct": 96.0,
+        "mcv2_pct": 90.0,
+        "p_eff_pct": 93.75,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "United States",
+        "iso3": "USA",
+        "year": 2023,
+        "mcv1_pct": 92.0,
+        "mcv2_pct": 95.0,
+        "p_eff_pct": 90.62,
+        "cases": 121,
+        "inc_per_1m": 0.35
+      },
+      {
+        "country": "Uzbekistan",
+        "iso3": "UZB",
+        "year": 2023,
+        "mcv1_pct": 99.0,
+        "mcv2_pct": 99.0,
+        "p_eff_pct": 97.52,
+        "cases": 1176,
+        "inc_per_1m": 32.99
+      },
+      {
+        "country": "Venezuela",
+        "iso3": "VEN",
+        "year": 2023,
+        "mcv1_pct": 68.0,
+        "mcv2_pct": 39.0,
+        "p_eff_pct": 63.07,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Vietnam",
+        "iso3": "VNM",
+        "year": 2023,
+        "mcv1_pct": 82.0,
+        "mcv2_pct": 86.0,
+        "p_eff_pct": 80.77,
+        "cases": 43,
+        "inc_per_1m": 0.43
+      },
+      {
+        "country": "Vanuatu",
+        "iso3": "VUT",
+        "year": 2023,
+        "mcv1_pct": 66.0,
+        "mcv2_pct": 21.0,
+        "p_eff_pct": 58.94,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Samoa",
+        "iso3": "WSM",
+        "year": 2023,
+        "mcv1_pct": 87.0,
+        "mcv2_pct": 75.0,
+        "p_eff_pct": 84.07,
+        "cases": 0,
+        "inc_per_1m": 0.0
+      },
+      {
+        "country": "Yemen",
+        "iso3": "YEM",
+        "year": 2023,
+        "mcv1_pct": 45.0,
+        "mcv2_pct": 39.0,
+        "p_eff_pct": 43.52,
+        "cases": 49755,
+        "inc_per_1m": 1263.11
+      },
+      {
+        "country": "South Africa",
+        "iso3": "ZAF",
+        "year": 2023,
+        "mcv1_pct": 80.0,
+        "mcv2_pct": 84.0,
+        "p_eff_pct": 78.8,
+        "cases": 1033,
+        "inc_per_1m": 16.34
+      },
+      {
+        "country": "Zambia",
+        "iso3": "ZMB",
+        "year": 2023,
+        "mcv1_pct": 86.0,
+        "mcv2_pct": 70.0,
+        "p_eff_pct": 82.55,
+        "cases": 5653,
+        "inc_per_1m": 272.78
+      },
+      {
+        "country": "Zimbabwe",
+        "iso3": "ZWE",
+        "year": 2023,
+        "mcv1_pct": 90.0,
+        "mcv2_pct": 77.0,
+        "p_eff_pct": 86.89,
+        "cases": 5532,
+        "inc_per_1m": 338.54
+      }
+    ]
+  },
+  "test3_post_pandemic_backsliding": {
+    "backsliding_drop_ge_5pp": {
+      "n": 85,
+      "median_inc_2023_2024_per_1m": 4.62,
+      "pct_outbreak_ge_20_per_1m": 36.5
+    },
+    "stable_high_ge_90pct": {
+      "n": 61,
+      "median_inc_2023_2024_per_1m": 0.93,
+      "pct_outbreak_ge_20_per_1m": 19.7
+    },
+    "top_backsliding_outbreaks": [
+      {
+        "country": "Democratic Republic of Congo",
+        "iso3": "COD",
+        "mcv1_2019": 65.0,
+        "mcv1_min_2020_2023": 52.0,
+        "mcv1_drop_pp": 13.0,
+        "mean_inc_2023_2024_per_1m": 2944.52
+      },
+      {
+        "country": "Azerbaijan",
+        "iso3": "AZE",
+        "mcv1_2019": 78.0,
+        "mcv1_min_2020_2023": 61.0,
+        "mcv1_drop_pp": 17.0,
+        "mean_inc_2023_2024_per_1m": 1279.97
+      },
+      {
+        "country": "Yemen",
+        "iso3": "YEM",
+        "mcv1_2019": 54.0,
+        "mcv1_min_2020_2023": 45.0,
+        "mcv1_drop_pp": 9.0,
+        "mean_inc_2023_2024_per_1m": 1263.11
+      },
+      {
+        "country": "Liberia",
+        "iso3": "LBR",
+        "mcv1_2019": 68.0,
+        "mcv1_min_2020_2023": 58.0,
+        "mcv1_drop_pp": 10.0,
+        "mean_inc_2023_2024_per_1m": 838.15
+      },
+      {
+        "country": "Central African Republic",
+        "iso3": "CAF",
+        "mcv1_2019": 37.0,
+        "mcv1_min_2020_2023": 32.0,
+        "mcv1_drop_pp": 5.0,
+        "mean_inc_2023_2024_per_1m": 745.48
+      },
+      {
+        "country": "Kazakhstan",
+        "iso3": "KAZ",
+        "mcv1_2019": 79.0,
+        "mcv1_min_2020_2023": 69.0,
+        "mcv1_drop_pp": 10.0,
+        "mean_inc_2023_2024_per_1m": 743.28
+      },
+      {
+        "country": "Gabon",
+        "iso3": "GAB",
+        "mcv1_2019": 62.0,
+        "mcv1_min_2020_2023": 52.0,
+        "mcv1_drop_pp": 10.0,
+        "mean_inc_2023_2024_per_1m": 469.66
+      },
+      {
+        "country": "Djibouti",
+        "iso3": "DJI",
+        "mcv1_2019": 83.0,
+        "mcv1_min_2020_2023": 50.0,
+        "mcv1_drop_pp": 33.0,
+        "mean_inc_2023_2024_per_1m": 386.83
+      }
+    ],
+    "top_stable_high_exceptions": [
+      {
+        "country": "Kyrgyzstan",
+        "iso3": "KGZ",
+        "mcv1_2019": 96.0,
+        "mcv1_min_2020_2023": 92.0,
+        "mcv1_drop_pp": 4.0,
+        "mean_inc_2023_2024_per_1m": 996.11
+      },
+      {
+        "country": "Armenia",
+        "iso3": "ARM",
+        "mcv1_2019": 95.0,
+        "mcv1_min_2020_2023": 94.0,
+        "mcv1_drop_pp": 1.0,
+        "mean_inc_2023_2024_per_1m": 188.22
+      },
+      {
+        "country": "Tonga",
+        "iso3": "TON",
+        "mcv1_2019": 99.0,
+        "mcv1_min_2020_2023": 99.0,
+        "mcv1_drop_pp": 0.0,
+        "mean_inc_2023_2024_per_1m": 114.71
+      },
+      {
+        "country": "Russia",
+        "iso3": "RUS",
+        "mcv1_2019": 98.0,
+        "mcv1_min_2020_2023": 97.0,
+        "mcv1_drop_pp": 1.0,
+        "mean_inc_2023_2024_per_1m": 89.95
+      },
+      {
+        "country": "Saudi Arabia",
+        "iso3": "SAU",
+        "mcv1_2019": 95.0,
+        "mcv1_min_2020_2023": 96.0,
+        "mcv1_drop_pp": -1.0,
+        "mean_inc_2023_2024_per_1m": 67.76
+      },
+      {
+        "country": "Turkey",
+        "iso3": "TUR",
+        "mcv1_2019": 97.0,
+        "mcv1_min_2020_2023": 95.0,
+        "mcv1_drop_pp": 2.0,
+        "mean_inc_2023_2024_per_1m": 58.3
+      },
+      {
+        "country": "Malaysia",
+        "iso3": "MYS",
+        "mcv1_2019": 97.0,
+        "mcv1_min_2020_2023": 95.0,
+        "mcv1_drop_pp": 2.0,
+        "mean_inc_2023_2024_per_1m": 56.99
+      },
+      {
+        "country": "United Arab Emirates",
+        "iso3": "ARE",
+        "mcv1_2019": 99.0,
+        "mcv1_min_2020_2023": 98.0,
+        "mcv1_drop_pp": 1.0,
+        "mean_inc_2023_2024_per_1m": 45.48
+      }
+    ]
+  },
+  "test4_theoretical_benchmarks": {
+    "backsliding_slope_5pp_drop": [
+      {
+        "pathogen": "Measles",
+        "R0": 15,
+        "eff": 0.95,
+        "delta_Reff_at_5pp": 0.7125
+      },
+      {
+        "pathogen": "Pertussis",
+        "R0": 12,
+        "eff": 0.95,
+        "delta_Reff_at_5pp": 0.57
+      },
+      {
+        "pathogen": "Rubella",
+        "R0": 6,
+        "eff": 0.95,
+        "delta_Reff_at_5pp": 0.285
+      },
+      {
+        "pathogen": "Polio",
+        "R0": 5,
+        "eff": 0.95,
+        "delta_Reff_at_5pp": 0.2375
+      }
+    ]
+  }
+}

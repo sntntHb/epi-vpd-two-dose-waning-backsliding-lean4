@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this formalization or empirical analysis, please cite it as below."
+title: "Childhood Vaccine-Preventable Disease Eradication Theory: Anderson-May Age Shift, Single-Dose Infeasibility, Two-Dose Primary-Failure Rescue, McLean-Blower Waning Thresholds, and Backsliding Fragility (Lean 4 Formalization and 1980-2024 WHO/UNICEF Global Measles & MCV1/MCV2 Open-Data Validation)"
+authors:
+  - family-names: "Takeyama"
+    given-names: "Keito"
+date-released: "2026-12-24"
+version: "1.0.0"
+license: "MIT"
+repository-code: "https://github.com/sntntHb/epi-vpd-two-dose-waning-backsliding-lean4"
+keywords:
+  - mathematical epidemiology
+  - measles
+  - vaccine-preventable diseases
+  - herd immunity
+  - waning immunity
+  - MCV1
+  - MCV2
+  - Lean 4
+  - formal verification

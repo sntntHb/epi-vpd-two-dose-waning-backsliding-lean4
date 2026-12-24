@@ -1,0 +1,8 @@
+*.olean
+*.ilean
+Audit.lean
+__pycache__/
+*.pyc
+paper/manuscript_print.html
+.zenodo_token
+data/raw/

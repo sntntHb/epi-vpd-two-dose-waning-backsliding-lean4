@@ -1,0 +1,30 @@
+{
+  "title": "Childhood Vaccine-Preventable Disease Eradication Theory: Anderson–May Age Shift, Single-Dose Infeasibility, Two-Dose Primary-Failure Rescue, McLean–Blower Waning Thresholds, and Backsliding Fragility (Lean 4 Formalization and 1980–2024 WHO/UNICEF Global Measles & MCV1/MCV2 Open-Data Validation)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>Standalone, zero-dependency <strong>Lean 4.36.0</strong> formalization (release <code>v1.0.0</code>) of four foundational structural theorems in childhood vaccine-preventable disease (VPD) eradication theory (<code>VpdTwoDoseWaningTheory.lean</code>: 1,691 lines, 171 theorems and lemmas, 42 definitions/structures, 11 instances, 509 audited declarations, 0 non-standard axioms, <code>Init</code>-only) paired with live open-data validation against 1980–2024 WHO/UNICEF WUENIC, WHO Global Health Observatory (<code>MCV2</code>), and Our World in Data global measles datasets.</p><p><strong>Machine-Checked Theorems (Parts I–V):</strong> (1) Anderson–May herd threshold, single-dose infeasibility (<code>imperfect_efficacy_eradication_impossible</code>), and sub-threshold mean age shift (<code>anderson_may_age_shift_strict_mono</code>); (2) two-dose primary-failure rescue (<code>two_dose_rescues_single_dose_barrier</code>) and zero-dose marginal immunity priority (<code>first_dose_vs_second_dose_priority_iff</code>); (3) McLean–Blower waning-immunity impossibility boundary (<code>waning_impossibility_iff</code>); (4) coverage-backsliding resurgence ignition and high-R<sub>0</sub> fragility (<code>coverage_backsliding_ignites_resurgence_iff</code>, <code>high_r0_amplifies_backsliding_impact</code>); and (5) five kernel-decided <code>RatQ</code> witnesses cross-checked across 10,000 exact <code>Fraction</code> trials.</p><p><strong>Empirical Open-Data Validation:</strong> Global reported measles fell 96.6% (3.85M in 1980 &rarr; 132k in 2016) before surging 5.1&times; to 676k in 2024 after pandemic MCV1 backsliding (86% &rarr; 81%). Across n = 178 countries in 2024, median incidence drops 21.5&times; from MCV1 &lt; 80% (35.18/1M) to MCV1 &ge; 95% &amp; MCV2 &ge; 90% (1.64/1M; 12 dual-high outbreak exceptions), while countries with &ge;5 pp post-pandemic backsliding (n = 85) suffered 5.0&times; higher median 2023–2024 incidence (4.62 vs. 0.93/1M) than stable high-coverage countries (n = 61). <em>Scope note:</em> Formal proofs verify algebraic properties of the theoretical models and do not constitute a formal resolution of real-world measles eradication.</p>",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "mathematical epidemiology",
+    "measles",
+    "vaccine-preventable diseases",
+    "herd immunity",
+    "waning immunity",
+    "MCV1",
+    "MCV2",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sntntHb/epi-vpd-two-dose-waning-backsliding-lean4",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

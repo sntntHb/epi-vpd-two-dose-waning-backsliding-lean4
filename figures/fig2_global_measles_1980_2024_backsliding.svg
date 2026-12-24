@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 440" width="980" height="440">
+  <title>Figure 2: Global Measles 1980-2024 Collapse &amp; High-R0 Backsliding Fragility</title>
+  <style>
+    .bg { fill: #ffffff; }
+    .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; }
+    .axis { stroke: #334155; stroke-width: 1.4; }
+    .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #0f172a; }
+    .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.6px; fill: #475569; }
+    .ptitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1e293b; }
+    .label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; fill: #334155; }
+    .tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; fill: #475569; }
+    .annot { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.2px; font-weight: 600; fill: #0f172a; }
+    .legend { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; fill: #1e293b; }
+  </style>
+  <rect class="bg" x="0" y="0" width="980" height="440" rx="6"/>
+  <text class="title" x="24" y="28">Figure 2. Global Measles Collapse &amp; Resurgence (1980–2024) and High-R₀ Backsliding Fragility (Part IV)</text>
+  <text class="subtitle" x="24" y="46">Global cases fell 96.6% (3.85M → 132k) then surged 5.1× to 675k after 2020–21 MCV1 backsliding; measles ΔR_eff is 2.5× rubella</text>
+  <rect class="panel" x="72" y="82" width="410" height="295"/>
+  <text class="ptitle" x="72" y="72">A. WHO Global Reported Measles Cases (1980–2024)</text>
+  <line class="grid" x1="72" y1="377.0" x2="482" y2="377.0"/>
+  <text class="tick" x="64" y="381.0" text-anchor="end">0M</text>
+  <line class="grid" x1="72" y1="306.8" x2="482" y2="306.8"/>
+  <text class="tick" x="64" y="310.8" text-anchor="end">1M</text>
+  <line class="grid" x1="72" y1="236.5" x2="482" y2="236.5"/>
+  <text class="tick" x="64" y="240.5" text-anchor="end">2M</text>
+  <line class="grid" x1="72" y1="166.3" x2="482" y2="166.3"/>
+  <text class="tick" x="64" y="170.3" text-anchor="end">3M</text>
+  <line class="grid" x1="72" y1="96.0" x2="482" y2="96.0"/>
+  <text class="tick" x="64" y="100.0" text-anchor="end">4M</text>
+  <line class="grid" x1="72.0" y1="82" x2="72.0" y2="377"/>
+  <text class="tick" x="72.0" y="393" text-anchor="middle">1980</text>
+  <line class="grid" x1="165.2" y1="82" x2="165.2" y2="377"/>
+  <text class="tick" x="165.2" y="393" text-anchor="middle">1990</text>
+  <line class="grid" x1="258.4" y1="82" x2="258.4" y2="377"/>
+  <text class="tick" x="258.4" y="393" text-anchor="middle">2000</text>
+  <line class="grid" x1="351.5" y1="82" x2="351.5" y2="377"/>
+  <text class="tick" x="351.5" y="393" text-anchor="middle">2010</text>
+  <line class="grid" x1="407.5" y1="82" x2="407.5" y2="377"/>
+  <text class="tick" x="407.5" y="393" text-anchor="middle">2016</text>
+  <line class="grid" x1="482.0" y1="82" x2="482.0" y2="377"/>
+  <text class="tick" x="482.0" y="393" text-anchor="middle">2024</text>
+  <polyline fill="none" stroke="#dc2626" stroke-width="2.6" points="72.00,106.43 81.32,90.54 90.64,122.47 99.95,125.12 109.27,164.39 118.59,178.96 127.91,231.00 137.23,258.80 146.55,260.13 155.86,249.00 165.18,283.93 174.50,280.76 183.82,272.96 193.14,296.65 202.45,311.90 211.77,326.40 221.09,315.88 230.41,319.01 239.73,328.22 249.05,324.15 258.36,317.05 267.68,317.36 277.00,335.81 286.32,329.25 295.64,340.94 304.95,335.86 314.27,350.48 323.59,356.98 332.91,357.42 342.23,357.43 351.55,352.85 360.86,351.76 370.18,362.08 379.50,357.66 388.82,357.19 398.14,361.91 407.45,367.69 416.77,364.82 426.09,351.76 435.41,315.66 444.73,365.82 454.05,368.35 463.36,362.48 472.68,330.00 482.00,329.55"/>
+  <circle cx="407.5" cy="367.7" r="4.5" fill="#0f766e" stroke="#ffffff" stroke-width="1.2"/>
+  <text class="annot" x="401.5" y="355.7" text-anchor="end" fill="#0f766e">2016 trough: 132k</text>
+  <circle cx="482.0" cy="329.6" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+  <text class="annot" x="476.0" y="319.6" text-anchor="end" fill="#b91c1c">2024 surge: 676k</text>
+  <line class="axis" x1="72" y1="377" x2="482" y2="377"/>
+  <line class="axis" x1="72" y1="82" x2="72" y2="377"/>
+  <text class="label" x="277.0" y="413" text-anchor="middle">Year (Global MCV1 rose 16% → 86% → 81% → 84%)</text>
+  <text class="label" transform="rotate(-90 22 229.5)" x="22" y="229.5" text-anchor="middle">Reported Measles Cases (Millions)</text>
+  <rect class="panel" x="550" y="82" width="400" height="295"/>
+  <text class="ptitle" x="550" y="72">B. ΔR_eff Jump from Equal 5 pp Coverage Drop (e = 95%)</text>
+  <line class="grid" x1="550" y1="377.0" x2="950" y2="377.0"/>
+  <text class="tick" x="542" y="381.0" text-anchor="end">+0.0</text>
+  <line class="grid" x1="550" y1="307.6" x2="950" y2="307.6"/>
+  <text class="tick" x="542" y="311.6" text-anchor="end">+0.2</text>
+  <line class="grid" x1="550" y1="238.2" x2="950" y2="238.2"/>
+  <text class="tick" x="542" y="242.2" text-anchor="end">+0.4</text>
+  <line class="grid" x1="550" y1="168.8" x2="950" y2="168.8"/>
+  <text class="tick" x="542" y="172.8" text-anchor="end">+0.6</text>
+  <line class="grid" x1="550" y1="99.4" x2="950" y2="99.4"/>
+  <text class="tick" x="542" y="103.4" text-anchor="end">+0.8</text>
+  <rect x="571.0" y="129.7" width="58" height="247.3" fill="#dc2626" fill-opacity="0.88" rx="3"/>
+  <text class="annot" x="600.0" y="114.7" text-anchor="middle" fill="#dc2626">+0.713</text>
+  <text class="tick" x="600.0" y="125.7" text-anchor="middle">(R₀=15)</text>
+  <text class="tick" x="600.0" y="393" text-anchor="middle">Measles</text>
+  <rect x="671.0" y="179.2" width="58" height="197.8" fill="#d97706" fill-opacity="0.88" rx="3"/>
+  <text class="annot" x="700.0" y="164.2" text-anchor="middle" fill="#d97706">+0.570</text>
+  <text class="tick" x="700.0" y="175.2" text-anchor="middle">(R₀=12)</text>
+  <text class="tick" x="700.0" y="393" text-anchor="middle">Pertussis</text>
+  <rect x="771.0" y="278.1" width="58" height="98.9" fill="#2563eb" fill-opacity="0.88" rx="3"/>
+  <text class="annot" x="800.0" y="263.1" text-anchor="middle" fill="#2563eb">+0.285</text>
+  <text class="tick" x="800.0" y="274.1" text-anchor="middle">(R₀=6)</text>
+  <text class="tick" x="800.0" y="393" text-anchor="middle">Rubella</text>
+  <rect x="871.0" y="294.6" width="58" height="82.4" fill="#0f766e" fill-opacity="0.88" rx="3"/>
+  <text class="annot" x="900.0" y="279.6" text-anchor="middle" fill="#0f766e">+0.237</text>
+  <text class="tick" x="900.0" y="290.6" text-anchor="middle">(R₀=5)</text>
+  <text class="tick" x="900.0" y="393" text-anchor="middle">Polio</text>
+  <line class="axis" x1="550" y1="377" x2="950" y2="377"/>
+  <line class="axis" x1="550" y1="82" x2="550" y2="377"/>
+  <text class="label" transform="rotate(-90 500 229.5)" x="500" y="229.5" text-anchor="middle">Reproduction Number Jump ΔR_eff = R₀·e·Δv</text>
+</svg>
