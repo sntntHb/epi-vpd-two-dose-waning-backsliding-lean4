@@ -1,6 +1,6 @@
 # Childhood Vaccine-Preventable Disease Eradication Theory: Lean 4 Formalization & 1980–2024 WHO/UNICEF Measles Validation
 
-[![Verify Lean 4](https://github.com/sntntHb/epi-vpd-two-dose-waning-backsliding-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/epi-vpd-two-dose-waning-backsliding-lean4/actions/workflows/verify.yml)
+[![Verify Lean 4](https://github.com/sntntHb/epi-vpd-two-dose-waning-backsliding-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/epi-vpd-two-dose-waning-backsliding-lean4/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25585777.svg)](https://doi.org/10.5281/zenodo.25585777)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A standalone, zero-dependency **Lean 4.36.0** formalization of four foundational structural theorems in childhood vaccine-preventable disease (VPD) eradication theory, paired with live open-data validation against **1980–2024 WHO/UNICEF WUENIC**, **WHO GHO (`MCV2`)**, and **Our World in Data** global measles surveillance datasets.
@@ -31,3 +31,7 @@ lean VpdTwoDoseWaningTheory.lean
 python verify_all.py
 python scripts/generate_figures.py
 ```
+
+## Citation & Permanent Archive
+- **Zenodo Version DOI (`v1.0.0`):** [`10.5281/zenodo.25585777`](https://doi.org/10.5281/zenodo.25585777)
+- **Zenodo Concept DOI (all versions):** [`10.5281/zenodo.25585776`](https://doi.org/10.5281/zenodo.25585776)

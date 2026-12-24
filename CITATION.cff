@@ -6,6 +6,7 @@ authors:
     given-names: "Keito"
 date-released: "2026-12-24"
 version: "1.0.0"
+doi: "10.5281/zenodo.25585777"
 license: "MIT"
 repository-code: "https://github.com/sntntHb/epi-vpd-two-dose-waning-backsliding-lean4"
 keywords:
